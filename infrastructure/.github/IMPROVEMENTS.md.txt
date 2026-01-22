@@ -1,0 +1,4 @@
+Future improvements:
+- Add CloudWatch alarms
+- Add WAF and CDN
+- Implement blue-green deployments

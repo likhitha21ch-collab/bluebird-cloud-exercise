@@ -1,0 +1,4 @@
+Traffic Spike: Auto Scaling handles increased load.
+Security Incident: Logs and IAM reviews used.
+Cost Reduction: Right-size resources.
+Disaster Recovery: Redeploy using Terraform in another region.

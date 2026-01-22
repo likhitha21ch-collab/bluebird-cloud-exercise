@@ -1,0 +1,11 @@
+#!/bin/bash
+echo "Initializing Terraform"
+terraform init
+
+echo "Validating Terraform"
+terraform validate
+
+echo "Planning Terraform"
+terraform plan
+
+echo "Apply intentionally skipped to avoid costs"

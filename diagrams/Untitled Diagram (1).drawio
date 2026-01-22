@@ -1,0 +1,105 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" version="29.3.4">
+  <diagram name="Page-1" id="ZAUfVzWetSrX-y5U86yk">
+    <mxGraphModel dx="786" dy="464" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9673a6;fillStyle=auto;fillColor=#e1d5e7;" value="&lt;div&gt;VPC (10.0.0.0/16)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="340" width="660" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;div&gt;Public Subnet (AZ-1)&lt;/div&gt;&lt;div&gt;Application Load Balancer&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="100" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;div&gt;Public Subnet (AZ-2)&lt;/div&gt;&lt;div&gt;Application Load Balancer&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="450" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;Private Subnet (AZ-1)&lt;/div&gt;&lt;div&gt;EC2 Auto Scaling&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="100" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;Private Subnet (AZ-2)&lt;/div&gt;&lt;div&gt;EC2 Auto Scaling&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="450" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;RDS (Multi-AZ)&lt;/div&gt;&lt;div&gt;Private Subnets&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="115" x="275" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;div&gt;Internet Users&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;div&gt;S3 Bucket&lt;/div&gt;&lt;div&gt;Static Assets&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-10" edge="1" parent="1" source="k7-v4MLDHRwerjuVMXA3-7" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="30" />
+            </Array>
+            <mxPoint x="650" y="80" as="sourcePoint" />
+            <mxPoint x="350" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-13" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;strokeColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="140" as="sourcePoint" />
+            <mxPoint x="350" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k7-v4MLDHRwerjuVMXA3-15" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="k7-v4MLDHRwerjuVMXA3-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="140" as="sourcePoint" />
+            <mxPoint x="370" y="115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lCQ9z_FdMxoz5Slgeh4K-2" edge="1" parent="1" source="k7-v4MLDHRwerjuVMXA3-1" style="endArrow=none;html=1;rounded=0;exitX=0.242;exitY=0.324;exitDx=0;exitDy=0;entryX=0.448;entryY=0.99;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="k7-v4MLDHRwerjuVMXA3-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="210" />
+              <mxPoint x="513" y="210" />
+            </Array>
+            <mxPoint x="130" y="230" as="sourcePoint" />
+            <mxPoint x="180" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lCQ9z_FdMxoz5Slgeh4K-3" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="330" y="250" />
+            </Array>
+            <mxPoint x="450" y="250" as="sourcePoint" />
+            <mxPoint x="330" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lCQ9z_FdMxoz5Slgeh4K-4" edge="1" parent="1" source="k7-v4MLDHRwerjuVMXA3-4" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="270" as="sourcePoint" />
+            <mxPoint x="330" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lCQ9z_FdMxoz5Slgeh4K-5" edge="1" parent="1" source="k7-v4MLDHRwerjuVMXA3-5" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="340" />
+              <mxPoint x="170" y="340" />
+            </Array>
+            <mxPoint x="120" y="370" as="sourcePoint" />
+            <mxPoint x="170" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lCQ9z_FdMxoz5Slgeh4K-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="k7-v4MLDHRwerjuVMXA3-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="340" as="sourcePoint" />
+            <mxPoint x="430" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lCQ9z_FdMxoz5Slgeh4K-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="220" />
+            </Array>
+            <mxPoint x="330" y="230" as="sourcePoint" />
+            <mxPoint x="740" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

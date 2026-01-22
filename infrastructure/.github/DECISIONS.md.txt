@@ -1,0 +1,3 @@
+AWS was chosen for reliability and service maturity.
+Terraform was selected for simplicity and speed.
+Multi-AZ architecture ensures high availability.
